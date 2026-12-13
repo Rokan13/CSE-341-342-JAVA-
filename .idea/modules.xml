@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/UserRegistration-20261213T133431Z-1-001.iml" filepath="$PROJECT_DIR$/UserRegistration-20261213T133431Z-1-001.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/Lab_user_pass.iml" filepath="$PROJECT_DIR$/Lab_user_pass.iml" />
+>>>>>>> 04787a0fac681dd6f4a9785a069ad0fb54275e4f
     </modules>
   </component>
 </project>
